@@ -1,0 +1,12 @@
+pandas
+numpy
+torch
+transformers
+tensorflow
+opencv-python
+shap
+scikit-learn
+jupyterlab
+deepface
+joblib
+tf-keras
